@@ -12,7 +12,7 @@ jobs:
     # เพิ่มส่วนนี้ก่อน Step Checkout
       - uses: actions/setup-node@v4
         with:
-          node-version: '18' # Node.js 18 เป็นเวอร์ชันที่ใช้กันทั่วไปสำหรับ Next.js/Vite/React
+          node-version: '20' # Node.js 18 เป็นเวอร์ชันที่ใช้กันทั่วไปสำหรับ Next.js/Vite/React
       # จบส่วนที่เพิ่ม
       - uses: actions/checkout@v4
       - run: npm ci && npm run build
