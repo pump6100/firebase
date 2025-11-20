@@ -17,4 +17,3 @@ jobs:
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_STUDIO_6167246827_F74EE }}
           channelId: live
           projectId: studio-6167246827-f74ee
-          entryPoint: ./web-app
